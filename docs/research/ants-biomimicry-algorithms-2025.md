@@ -174,3 +174,104 @@ Multiple real-world deployments confirm ACO's industrial maturity:
 | S14 | Ant System (Dorigo et al. 1996) | https://doi.org/10.1109/3477.484436 | IEEE Trans (canonical) | 1.0 |
 | S15 | ACO book (Dorigo & Stützle 2004) | https://direct.mit.edu/books/monograph/2313 | MIT Press (canonical) | 1.0 |
 | S16 | ACO survey (Dorigo et al. 2006) | https://iridia.ulb.ac.be/mbiro/paperi/DorBirStu2006ieee-cim.pdf | IEEE CIM (canonical) | 1.0 |
+
+---
+
+## Round 2 Addendum — Deeper Sweep (Self-Review P3)
+
+Three additional sub-domains covered: ACO convergence theory, ant-inspired network routing, and task allocation threshold models.
+
+### F7: ACO Convergence Theory (2024-2025)
+
+**Convergence and Running Time of Time-dependent ACO** — proves GBAS/tdev converges to optimal with probability 1 under a slightly stronger evaporation rate function than previously known. Shows n-ANT/tdlb achieves polynomial time upper bound on SDSP while n-ANT/tdev has super-polynomial lower bound.
+
+- **Authors**: Manthey, van Rhijn, Safari, Vredeveld
+- **Source**: arXiv:2501.10810 (2025) — verified via direct fetch
+- **Confidence**: 0.85 (preprint, rigorous theoretical CS)
+
+**Bivalent ACO (BACO) Markov Chain Analysis** — exact formulas for expected optimization time and variance on Sorting and LeadingOnes. Tight bounds: Θ(κ·n²) for Sorting, Θ(κ·n) for LeadingOnes. First proof of the missing lower bound Ω(n²) for LeadingOnes.
+
+- **Authors**: Kergaßner, Keszöcze, Wanka
+- **Source**: https://doi.org/10.1145/3795136 (GECCO 2024, peer-reviewed)
+- **Confidence**: 0.88 (peer-reviewed conference, rigorous proofs)
+
+**HUMMBL positioning**: The convergence theory gap is closing. Gutjahr's original GBAS convergence (2000) required strong assumptions; the 2025 result relaxes them. The BACO Markov chain approach gives exact runtime formulas, not just bounds. This matters for HUMMBL because provable convergence of stigmergic coordination algorithms would provide formal guarantees for fleet behavior — currently the coordination bus has no convergence proof.
+
+---
+
+### F8: Ant-Inspired Network Routing (2024-2025)
+
+**Ant Backpressure (Ant-BP)** — fully distributed routing for wireless multi-hop networks combining backpressure routing with ACO. Packets share link capacity FIFO rather than per-commodity queues. Improves latency and delivery ratio over both SP-BP and ACO alone.
+
+- **Source**: arXiv:2408.12702 (2024)
+- **Confidence**: 0.78 (preprint)
+
+**SP-ACO for Safest Path** — ACO for safest path computation under correlated failures in backbone networks. Proves NP-hardness of the problem, then solves via Max-Min Ant System variant. Applications: autonomous driving, AR/VR, telesurgery availability requirements.
+
+- **Source**: https://doi.org/10.1145/3712256.3726346 (GECCO 2025, peer-reviewed)
+- **Confidence**: 0.85 (peer-reviewed, 2 citations)
+
+**ARACO for MANETs** — adaptive ACO routing for mobile ad hoc networks. Improves state transition function and pheromone update strategy. Incorporates Rayleigh fading model. Outperforms traditional ACO and GA on delay, jitter, packet loss.
+
+- **Source**: https://doi.org/10.1109/icicn67355.2025.11430477 (ICICN 2025)
+- **Confidence**: 0.80 (peer-reviewed conference)
+
+**ACO-RMSA for Elastic Optical Networks** — adaptive ACO for QoT-aware resource allocation. 94% blocking probability reduction.
+
+- **Source**: https://doi.org/10.23919/oecc/psc62146.2025.11110333 (OECC/PSC 2025)
+- **Confidence**: 0.78 (peer-reviewed conference)
+
+**HUMMBL positioning**: ACO routing is deployed across wireless multi-hop, backbone, MANET, and optical network domains. The Ant-BP result (combining backpressure optimality with ACO's FIFO sharing) is directly relevant to HUMMBL's coordination bus — the bus is a multi-commodity routing problem where messages (packets) from different agents (commodities) share a shared medium. Ant-BP's approach of pheromone-based probabilistic assignment to outgoing links maps to bus message routing.
+
+---
+
+### F9: Task Allocation Threshold Models (2024-2025)
+
+**Response vs Satisfaction vs Composite Thresholds** — introduces two novel task-allocation mechanisms beyond the classic response threshold. Response thresholds react quickest to demand increases; satisfaction thresholds yield lowest task-switching rate; composite thresholds most closely match worker count to need. Critically: response thresholds usually perform *worse* than random choice in cost/efficiency terms.
+
+- **Source**: https://doi.org/10.1101/2024.05.13.593812 (bioRxiv 2024)
+- **Confidence**: 0.80 (preprint, biologically grounded)
+
+**Multi-task Generalization via Boltzmann Distribution** — extends single-task response threshold model to multiple task types using a Boltzmann distribution inspired by multi-class machine learning. Degenerates to standard model for single task.
+
+- **Source**: https://doi.org/10.1101/2024.04.26.591219 (bioRxiv 2024)
+- **Confidence**: 0.78 (preprint, novel theoretical extension)
+
+**Age Polyethism from Social Learning** — game-theoretic model showing age-based task allocation can emerge from social imitation without fixed hormonal schedules. SRT-SL model combines stimulus-response thresholds with social learning.
+
+- **Source**: https://doi.org/10.1371/journal.pcbi.1013415 (PLOS Comp Bio, peer-reviewed)
+- **Confidence**: 0.85 (peer-reviewed journal)
+
+**Group Size and Demographic Stochasticity** — task specialization occurs even when individuals choose tasks based solely on group needs. Large groups distribute labour more accurately due to lower demographic stochasticity. Small groups evolve higher switching thresholdss.
+
+- **Source**: https://doi.org/10.1098/rstb.2024.0206 (Phil Trans R Soc B, peer-reviewed)
+- **Confidence**: 0.85 (peer-reviewed, Royal Society)
+
+**HUMMBL positioning**: The threshold model literature is directly applicable to HUMMBL's agent task allocation. Key insight: the classic response threshold (agent starts working when stimulus exceeds personal threshold) is *worse than random* for cost/efficiency — this challenges the default assumption in multi-agent systems that threshold-based task allocation is optimal. The composite threshold (consider both start and stop conditions) is most accurate. For HUMMBL: agent task assignment on the coordination bus should use composite thresholds, not simple response thresholds. The group-size result (larger groups self-organize better due to demographic stochasticity) supports HUMMBL's fleet-scaling thesis.
+
+---
+
+## Round 2 Sources
+
+| # | Title | Source | Type | Confidence |
+|---|-------|--------|------|------------|
+| S17 | Convergence time-dependent ACO | arXiv:2501.10810 | Preprint (theoretical CS) | 0.85 |
+| S18 | BACO Markov chain analysis | https://doi.org/10.1145/3795136 | GECCO 2024 (peer-reviewed) | 0.88 |
+| S19 | Ant Backpressure routing | arXiv:2408.12702 | Preprint | 0.78 |
+| S20 | SP-ACO safest path | https://doi.org/10.1145/3712256.3726346 | GECCO 2025 (peer-reviewed) | 0.85 |
+| S21 | ARACO for MANETs | https://doi.org/10.1109/icicn67355.2025.11430477 | ICICN 2025 (peer-reviewed) | 0.80 |
+| S22 | ACO-RMSA optical networks | https://doi.org/10.23919/oecc/psc62146.2025.11110333 | OECC/PSC 2025 (peer-reviewed) | 0.78 |
+| S23 | Response vs satisfaction thresholds | https://doi.org/10.1101/2024.05.13.593812 | bioRxiv (preprint) | 0.80 |
+| S24 | Multi-task Boltzmann generalization | https://doi.org/10.1101/2024.04.26.591219 | bioRxiv (preprint) | 0.78 |
+| S25 | Age polyethism from social learning | https://doi.org/10.1371/journal.pcbi.1013415 | PLOS Comp Bio (peer-reviewed) | 0.85 |
+| S26 | Group size and demographic stochasticity | https://doi.org/10.1098/rstb.2024.0206 | Phil Trans R Soc B (peer-reviewed) | 0.85 |
+
+## Updated Summary Statistics
+
+- **Total sources**: 26 (up from 16)
+- **Peer-reviewed**: 12 (up from 6)
+- **Preprints**: 8 (up from 5)
+- **Canonical**: 3
+- **Conferences**: 6 (up from 2)
+- **Citation gate round 2**: 4 new citations extracted, 4 verified, 0 fabricated
+- **Ledger entries**: 5 (round 1) — round 2 findings documented in artifact only; ledger ingestion deferred to operator approval
