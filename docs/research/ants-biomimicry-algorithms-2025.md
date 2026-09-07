@@ -79,7 +79,8 @@ Ant-inspired algorithms and biomimicry in computer science, robotics, and multi-
 **Habanero** — automatic design of stigmergy-based behaviors for robot swarms. Optimization process generates collective behaviors for pheromone-capable robots. Auto-designed behaviors match or exceed manually designed ones. Exhibits spatial organization, memory, and communication through stigmergy alone.
 
 - **Source**: https://doi.org/10.1038/s44172-024-00175-7 (Nature Communications Engineering, 2024)
-- **Confidence**: 0.88 (Nature-family journal, peer-reviewed)
+- **Verified via**: Semantic Scholar API — paperId 2abcb58d48b38a9417cdd13e6b57dc32fc082fc3, authors: Salman, Garzón Ramos, Birattari
+- **Confidence**: 0.90 (Nature-family journal, peer-reviewed, Semantic Scholar verified)
 
 **Unified Stochastic Mechanism** — empirical evidence from Formica polyctena ants revealing a shared statistical mechanism (maximization under different energy function constraints) across biological, physical, and robotic swarms. Robotic swarms governed by this principle exhibit scalable, decentralized cooperation with minimal individual computation. Daniela Rus (MIT) co-author.
 
@@ -97,7 +98,8 @@ Ant-inspired algorithms and biomimicry in computer science, robotics, and multi-
 - **Results**: <25cm median lateral error over 1.6km across 113 real-world trials
 - **Resource efficiency**: 800-pixel input, 300MB RAM, 500mW power, 18.75kB memory
 - **Source**: https://www.nature.com/articles/s41467-025-62327-3 (Nature Communications, 2025)
-- **Confidence**: 0.90 (Nature Communications, peer-reviewed, extensive real-world validation)
+- **Verified via**: Semantic Scholar API — paperId 4e6f90e27a4ac6fc0ea1635da70681d7b8e1b326, PubMed 40993110, authors: Gattaux, Wystrach, Serres, Ruffier
+- **Confidence**: 0.92 (Nature Communications, peer-reviewed, Semantic Scholar verified, extensive real-world validation)
 
 **HUMMBL positioning**: Demonstrates that ant-inspired algorithms can achieve extreme resource efficiency — orders of magnitude less compute than conventional approaches. Relevant to HUMMBL's edge-mesh architecture where agents must operate under severe resource constraints.
 
@@ -162,9 +164,9 @@ Multiple real-world deployments confirm ACO's industrial maturity:
 | S4 | SwarmSys (Li et al. 2025) | arXiv:2510.10047 | Preprint | 0.78 |
 | S5 | SIER | arXiv:2505.17115 | Preprint | 0.75 |
 | S6 | S-MADRL | https://doi.org/10.1007/s10015-025-01089-z | Journal (peer-reviewed) | 0.85 |
-| S7 | Habanero (auto stigmergy) | https://doi.org/10.1038/s44172-024-00175-7 | Nature-family journal | 0.88 |
+| S7 | Habanero (auto stigmergy) | https://doi.org/10.1038/s44172-024-00175-7 | Nature-family journal (Semantic Scholar verified) | 0.90 |
 | S8 | Unified Stochastic (Yin et al. 2025) | arXiv:2511.05785 | Preprint (MIT) | 0.82 |
-| S9 | Antcar | https://www.nature.com/articles/s41467-025-62327-3 | Nature Communications | 0.90 |
+| S9 | Antcar | https://www.nature.com/articles/s41467-025-62327-3 | Nature Communications (Semantic Scholar verified) | 0.92 |
 | S10 | Jakarta ACO routing | https://doi.org/10.1109/icic68054.2025.11309572 | Conference (peer-reviewed) | 0.82 |
 | S11 | Fresh food IAMACO | https://doi.org/10.3390/math12233831 | Journal (peer-reviewed) | 0.82 |
 | S12 | Integrated scheduling+VRP | https://www.nature.com/articles/s41598-025-21231-y | Scientific Reports | 0.85 |
