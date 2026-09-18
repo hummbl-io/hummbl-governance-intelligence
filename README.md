@@ -36,7 +36,7 @@ This repo SHA-pins the following governance components:
 - `hummbl-primitives` v1.0.0 (SHA: eb3933e)
 - `hummbl-utf` v1.0.0 (SHA: 03700bb)
 
-See DEPENDENCIES.md for the dependency registry and verification procedures.
+See [docs/research/DEPENDENCIES.md](docs/research/DEPENDENCIES.md) for the dependency registry and verification procedures.
 
 ## Data Sources
 
@@ -145,7 +145,7 @@ See DEPENDENCIES.md for the dependency registry and verification procedures.
 8. Implement cognition dashboard
 9. Implement intelligence dashboard
 10. Implement governance dashboard
-11. Add DEPENDENCIES.md with SHA-pinned dependency registry
+11. Add docs/research/DEPENDENCIES.md with SHA-pinned dependency registry
 12. Add AGENTS.md with agent guidance for governance intelligence
 13. Add CHANGELOG.md for version tracking
 14. Re-run portfolio scoring after first substantive implementation pass
