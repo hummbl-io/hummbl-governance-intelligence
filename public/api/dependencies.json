@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "hummbl-base120-protocol",
+    "version": "1.0.0",
+    "sha": "f19619c89dc9f3f3b7142740454544e6ae91ba1a",
+    "purpose": "Base120 Chat Protocol v1 governance components, SY11 governance pattern, SY17 mode policy, SY18 telemetry schema"
+  },
+  {
+    "repo": "hummbl-basen",
+    "version": "1.0.0",
+    "sha": "78a20747f69860a208a67384eb2990ff01506abe",
+    "purpose": "BaseN transformation schema, validation engine, peer review process, and transformation registry"
+  },
+  {
+    "repo": "hummbl-living-ledgers",
+    "version": "1.0.0",
+    "sha": "0e5c6e0f46468d4ac6483cd5f039735dccc6b3f9",
+    "purpose": "Living ledger templates, attribution rules, and governance component registries"
+  },
+  {
+    "repo": "hummbl-primitives",
+    "version": "1.0.0",
+    "sha": "eb3933ea33043eeaa2af7afd9b1b6fadc45867a9",
+    "purpose": "4-primitive system (README.md, LICENSE, VERSION, AGENTS.md), compliance reporting, and validation pipeline"
+  },
+  {
+    "repo": "hummbl-utf",
+    "version": "1.0.0",
+    "sha": "03700bb19f1d7c56ee36e61c29c78750e9bb4a7d",
+    "purpose": "Unified Tier Framework: Problem Complexity Tiers (Section A) and BaseN/Base120 Integration (Section B)"
+  }
+]

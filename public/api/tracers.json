@@ -1,0 +1,50 @@
+[
+  {
+    "id": "model-cognition",
+    "name": "Model Cognition Tracer",
+    "category": "Cognition",
+    "description": "Traces model reasoning paths, step-by-step thinking tokens, epistemic certainty shifts, and decision-making processes.",
+    "metrics": [
+      "Reasoning Depth",
+      "Token Velocity",
+      "Certainty Delta",
+      "Branch Count"
+    ]
+  },
+  {
+    "id": "system-architecture",
+    "name": "System Architecture Tracer",
+    "category": "Structure",
+    "description": "Traces codebase evolution, dependency upgrades, structural coupling, and interface drift across all fleet repositories.",
+    "metrics": [
+      "Dependency Invariance",
+      "Coupling Index",
+      "Interface Stability",
+      "Schema Drift"
+    ]
+  },
+  {
+    "id": "agent-decision",
+    "name": "Agent Decision Tracer",
+    "category": "Execution",
+    "description": "Traces autonomous agent decisions, Crab Protocol cycles (Check, Reason, Act, Bus), tool invocation sequences, and task outcomes.",
+    "metrics": [
+      "Crab Cycle Latency",
+      "Tool Call Success",
+      "Contract Fidelity",
+      "Task Receipts"
+    ]
+  },
+  {
+    "id": "human-operator",
+    "name": "Human Operator Tracer",
+    "category": "Authority",
+    "description": "Traces human operator steering, non-authoritative reviews, approval delegations, and constitutional overrides.",
+    "metrics": [
+      "Delegation Lifespan",
+      "Override Frequency",
+      "Review Latency",
+      "Approval Tokens"
+    ]
+  }
+]

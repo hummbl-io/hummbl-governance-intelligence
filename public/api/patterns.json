@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mental-model-evolver",
+    "name": "Mental Model Evolver",
+    "type": "Evolver",
+    "description": "Continuously adapts Base120 mental models and operator lattices based on empirical execution feedback and cognitive variance."
+  },
+  {
+    "id": "pattern-detector",
+    "name": "Pattern Detector",
+    "type": "Detector",
+    "description": "Applies biomimicry and heuristic clustering algorithms to detect recurring anti-patterns, race conditions, and cognitive deadlocks."
+  },
+  {
+    "id": "learning-compounder",
+    "name": "Learning Compounder",
+    "type": "Compounder",
+    "description": "Synthesizes multi-session learnings and retrospective receipts into durable architectural decisions and instruction updates."
+  }
+]
