@@ -166,7 +166,7 @@ Governance intelligence infrastructure is new as of May 2026. Validation pending
 
 ## License
 
-HUMMBL, LLC proprietary.
+HUMMBL proprietary.
 
 ## Attribution
 
