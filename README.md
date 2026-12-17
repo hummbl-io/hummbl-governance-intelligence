@@ -47,21 +47,21 @@ See [docs/research/DEPENDENCIES.md](docs/research/DEPENDENCIES.md) for the depen
 - **Retention**: Indefinite (append-only)
 
 ### Git History
-- **Source**: All HUMMBL repos (Gitea)
+- **Source**: All HUMMBL repos (GitHub `hummbl-io` org; Gitea retired)
 - **Format**: Git commits, diffs, branches
-- **Access**: Via Gitea API or git clone
+- **Access**: Via GitHub API or git clone
 - **Retention**: Indefinite (git history)
 
 ### Cognitive Ledger
-- **Source**: founder-mode cognitive ledger
+- **Source**: founder-mode cognitive ledger (founder-mode repo archived; scavenge-only)
 - **Format**: JSONL (append-only)
 - **Access**: Via local filesystem
 - **Retention**: Indefinite (append-only)
 
 ### Living Ledgers
-- **Source**: hummbl-living-ledgers templates
+- **Source**: hummbl-living-ledgers templates (internal repo)
 - **Format**: Markdown (append-only)
-- **Access**: Via Gitea
+- **Access**: Via Git
 - **Retention**: Indefinite (append-only)
 
 ## Tracing Methodology
@@ -124,11 +124,11 @@ See [docs/research/DEPENDENCIES.md](docs/research/DEPENDENCIES.md) for the depen
 
 - **Dependencies**: SHA-pins `hummbl-base120-protocol`, `hummbl-basen`, `hummbl-living-ledgers`, `hummbl-primitives`, `hummbl-utf`
 - **Dependents**: None (foundational infrastructure)
-- **Related**: `founder-mode` (uses governance intelligence for Morning Briefing)
+- **Related**: `founder-mode` (archived; scavenge-only — historically used governance intelligence for Morning Briefing)
 
 ## Governance
 
-- Maintained under HUMMBL Gitea governance on Anvil
+- Maintained under HUMMBL governance; canonical repo is on GitHub (hummbl-io org)
 - Changes should use branches, pull requests, and bus receipts for consequential updates
 - Do not add secrets, credentials, private keys, or unreviewed vendor code
 - Tracing data is append-only and should never be modified or deleted
